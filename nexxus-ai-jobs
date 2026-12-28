@@ -1,0 +1,2014 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexxus AI Jobs — Africa-First Global AI Job Discovery</title>
+  <meta name="description" content="Empowering African youth and global talent to discover remote, hybrid, and on-site AI opportunities across training, engineering, research, and automation." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              50: '#F0F4FA',
+              100: '#D9E2F2',
+              700: '#163564',
+              800: '#0F274A',
+              900: '#0B1E3B',
+              950: '#071326',
+            },
+            ink: '#090D16',
+            pink: {
+              50: '#FDF2F8',
+              100: '#FCE7F3',
+              200: '#FBCFE8',
+              400: '#F472B6',
+              500: '#EC4899',
+              600: '#DB2777',
+            }
+          },
+          boxShadow: {
+            'soft': '0 4px 24px -4px rgba(11, 30, 59, 0.06)',
+            'card-hover': '0 14px 34px -8px rgba(11, 30, 59, 0.12)',
+            'pink-glow': '0 8px 28px -6px rgba(236, 72, 153, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #090D16;
+      background-color: #FFFFFF;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .hero-grid-bg {
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(236, 72, 153, 0.09) 0%, transparent 42%),
+        radial-gradient(circle at 85% 15%, rgba(11, 30, 59, 0.07) 0%, transparent 45%),
+        linear-gradient(to right, rgba(11, 30, 59, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 30, 59, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-pink-100 selection:text-navy-900">
+
+  <!-- Prototype Info Top Strip -->
+  <div class="bg-ink text-white text-xs py-2 px-4 text-center border-b border-white/10">
+    <span class="inline-flex items-center gap-2 flex-wrap justify-center">
+      <span class="inline-block w-2 h-2 rounded-full bg-pink-500 animate-pulse"></span>
+      <span><strong>Nexxus AI Jobs</strong> — Africa-first, global AI opportunity aggregator. All applications take place externally on partner websites.</span>
+    </span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-18">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-navy-900 flex items-center justify-center relative overflow-hidden shadow-sm">
+            <span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-pink-500 opacity-90"></span>
+            <svg class="w-5 h-5 text-white relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="font-display font-extrabold text-lg tracking-tight text-ink">Nexxus</span>
+            <span class="font-display font-bold text-lg text-pink-500"> AI</span>
+            <span class="hidden sm:inline font-display font-semibold text-xs uppercase tracking-wider text-navy-900 bg-navy-50 px-1.5 py-0.5 rounded ml-1">Jobs</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#jobs-explorer" class="hover:text-navy-900 transition-colors">Jobs</a>
+          <a href="#academy" class="hover:text-navy-900 transition-colors flex items-center gap-1.5">
+            AI Career Academy
+            <span class="text-[10px] font-semibold uppercase tracking-wide bg-pink-50 text-pink-600 px-1.5 py-0.5 rounded-full border border-pink-200/70">Soon</span>
+          </a>
+          <a href="#community" class="hover:text-navy-900 transition-colors">Community</a>
+          <a href="#about" class="hover:text-navy-900 transition-colors">About Us</a>
+          <a href="#contact" class="hover:text-navy-900 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="#partners" class="text-sm font-semibold text-navy-900 hover:text-pink-600 px-3 py-2 transition-colors">
+            Partner With Us
+          </a>
+          <a href="#jobs-explorer" class="inline-flex items-center gap-1.5 bg-navy-900 hover:bg-ink text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition-all shadow-sm">
+            <span>Explore AI Jobs</span>
+            <svg class="w-4 h-4 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-navy-900 hover:bg-slate-100">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#jobs-explorer" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-medium text-ink hover:bg-slate-50">Jobs</a>
+      <a href="#academy" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg font-medium text-ink hover:bg-slate-50">
+        <span>AI Career Academy</span>
+        <span class="text-[11px] font-semibold bg-pink-50 text-pink-600 px-2 py-0.5 rounded-full">Coming Soon</span>
+      </a>
+      <a href="#community" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-medium text-ink hover:bg-slate-50">Community</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-medium text-ink hover:bg-slate-50">About Us</a>
+      <a href="#partners" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-medium text-ink hover:bg-slate-50">Partner Opportunities</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-medium text-ink hover:bg-slate-50">Contact</a>
+      <div class="pt-2">
+        <a href="#jobs-explorer" class="mobile-nav-link block text-center bg-navy-900 text-white font-semibold py-2.5 rounded-xl">
+          Browse All AI Roles
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-grid-bg relative overflow-hidden pt-12 pb-16 lg:pt-20 lg:pb-24 border-b border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-4xl mx-auto text-center">
+          <!-- Pill Badge -->
+          <div class="inline-flex items-center gap-2 bg-white border border-pink-200 shadow-sm px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium text-navy-900 mb-6">
+            <span class="w-2 h-2 rounded-full bg-pink-500"></span>
+            <span>Africa-First AI Talent Gateway &bull; Open Worldwide</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight text-ink leading-[1.12] mb-5">
+            Discover Global <span class="text-navy-900 relative inline-block">AI Careers
+              <span class="absolute -bottom-1 left-0 w-full h-1.5 bg-pink-400/50 rounded-full"></span>
+            </span><br class="hidden sm:block" />
+            Built to Elevate <span class="text-pink-600">African Youth</span> &amp; Beyond
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto mb-8 leading-relaxed">
+            Explore curated remote, hybrid, and on-site opportunities across AI training, data annotation, machine learning, engineering, and automation—aggregated from vetted global partners.
+          </p>
+
+          <!-- Prominent Hero Job Search Bar -->
+          <form id="heroSearchForm" class="bg-white p-2.5 sm:p-3 rounded-2xl shadow-card-hover border border-slate-200/90 max-w-4xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5 items-center">
+              <!-- Keyword -->
+              <div class="md:col-span-5 flex items-center gap-2.5 px-3 py-2 bg-slate-50/80 rounded-xl border border-slate-200/60 focus-within:border-navy-900 focus-within:bg-white transition-colors">
+                <svg class="w-5 h-5 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <input id="heroKeywordInput" type="text" placeholder="Job title, skill (e.g. RLHF, Python, Annotation)" class="w-full bg-transparent text-sm text-ink placeholder-slate-400 focus:outline-none" />
+              </div>
+
+              <!-- Region -->
+              <div class="md:col-span-3 flex items-center gap-2 px-3 py-2 bg-slate-50/80 rounded-xl border border-slate-200/60 focus-within:border-navy-900 focus-within:bg-white transition-colors">
+                <svg class="w-5 h-5 text-pink-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <select id="heroRegionSelect" class="w-full bg-transparent text-sm text-ink focus:outline-none cursor-pointer">
+                  <option value="All">All Regions</option>
+                  <option value="Africa">Africa</option>
+                  <option value="Worldwide">Worldwide</option>
+                  <option value="Europe">Europe</option>
+                  <option value="North America">North America</option>
+                  <option value="Asia">Asia</option>
+                  <option value="Middle East">Middle East</option>
+                  <option value="South America">South America</option>
+                  <option value="Oceania">Oceania</option>
+                </select>
+              </div>
+
+              <!-- Work Mode -->
+              <div class="md:col-span-2 flex items-center gap-2 px-3 py-2 bg-slate-50/80 rounded-xl border border-slate-200/60 focus-within:border-navy-900 focus-within:bg-white transition-colors">
+                <select id="heroWorkModeSelect" class="w-full bg-transparent text-sm text-ink focus:outline-none cursor-pointer">
+                  <option value="All">Any Mode</option>
+                  <option value="Remote">Remote</option>
+                  <option value="Hybrid">Hybrid</option>
+                  <option value="On-site">On-site</option>
+                </select>
+              </div>
+
+              <!-- CTA -->
+              <div class="md:col-span-2">
+                <button type="submit" class="w-full bg-navy-900 hover:bg-ink text-white font-semibold text-sm py-3 px-4 rounded-xl transition-all shadow-sm flex items-center justify-center gap-1.5">
+                  <span>Find Jobs</span>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Quick Filter Chips -->
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs">
+            <span class="text-slate-500 font-medium">Quick Discovery:</span>
+            <button type="button" data-quick-filter="africa-remote" class="quick-chip bg-white hover:bg-pink-50 border border-slate-200 hover:border-pink-300 text-navy-900 font-medium px-3 py-1.5 rounded-full transition-colors">
+              Remote in Africa
+            </button>
+            <button type="button" data-quick-filter="training" class="quick-chip bg-white hover:bg-pink-50 border border-slate-200 hover:border-pink-300 text-navy-900 font-medium px-3 py-1.5 rounded-full transition-colors">
+              AI Training &amp; RLHF
+            </button>
+            <button type="button" data-quick-filter="worldwide" class="quick-chip bg-white hover:bg-pink-50 border border-slate-200 hover:border-pink-300 text-navy-900 font-medium px-3 py-1.5 rounded-full transition-colors">
+              Worldwide Remote
+            </button>
+            <button type="button" data-quick-filter="engineering" class="quick-chip bg-white hover:bg-pink-50 border border-slate-200 hover:border-pink-300 text-navy-900 font-medium px-3 py-1.5 rounded-full transition-colors">
+              AI Engineering
+            </button>
+          </div>
+
+          <!-- Key Trust Metrics -->
+          <div class="mt-10 pt-8 border-t border-slate-200/80 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-3xl mx-auto">
+            <div>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900">8</p>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">AI Career Categories</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-pink-600">54+</p>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">African Nations Eligible</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900">100%</p>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Direct Partner Referrals</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900">Global</p>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">8 Geographical Regions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured AI Opportunities -->
+    <section class="py-14 bg-slate-50/70 border-b border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-pink-600 mb-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-pink-500"></span>
+              Curated Spotlight
+            </span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink">Featured AI Opportunities</h2>
+            <p class="text-sm text-slate-600 mt-1">High-impact global and Africa-eligible roles from leading AI organizations.</p>
+          </div>
+          <a href="#jobs-explorer" class="text-sm font-semibold text-navy-900 hover:text-pink-600 inline-flex items-center gap-1 transition-colors">
+            <span>View all opportunities</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+
+        <div id="featuredJobsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Rendered dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Job Categories -->
+    <section class="py-14 bg-white border-b border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Explore By Specialization</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink mt-1">Popular AI Job Categories</h2>
+          <p class="text-sm text-slate-600 mt-2">Select any category below to filter matching openings across entry, mid, and senior levels.</p>
+        </div>
+
+        <div id="categoriesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Rendered dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Remote AI Jobs Strip -->
+    <section class="py-12 bg-navy-900 text-white relative overflow-hidden">
+      <div class="absolute right-0 top-0 w-72 h-72 bg-pink-500/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-7">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-white/10 text-pink-300 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-pink-400"></span>
+              Work From Anywhere
+            </div>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl">Latest Remote AI Jobs</h2>
+          </div>
+          <button id="filterRemoteOnlyBtn" class="self-start sm:self-auto bg-pink-500 hover:bg-pink-600 text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition-all shadow-pink-glow">
+            Filter All Remote Roles &darr;
+          </button>
+        </div>
+
+        <div id="latestRemoteGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Rendered dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Job Explorer -->
+    <section id="jobs-explorer" class="py-16 bg-slate-50/80 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Aggregated Live Directory</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink mt-1">Browse AI Opportunities</h2>
+            <p class="text-sm text-slate-600 mt-1">Filter by region, country, category, work mode, and contract type. Click any listing for details &amp; partner referral link.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <label for="sortSelect" class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Sort:</label>
+            <select id="sortSelect" class="bg-white border border-slate-200 rounded-xl text-sm font-medium text-ink px-3 py-2 focus:outline-none focus:border-navy-900">
+              <option value="featured">Featured First</option>
+              <option value="newest">Most Recent</option>
+              <option value="compensation">Compensation Listed</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+          <!-- Filters Sidebar -->
+          <aside class="lg:col-span-4 xl:col-span-3 bg-white rounded-2xl border border-slate-200/90 p-5 shadow-soft lg:sticky lg:top-24">
+            <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-100">
+              <h3 class="font-display font-bold text-base text-ink flex items-center gap-2">
+                <svg class="w-4 h-4 text-pink-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
+                </svg>
+                Filter Jobs
+              </h3>
+              <button id="clearFiltersBtn" type="button" class="text-xs font-semibold text-pink-600 hover:text-navy-900 transition-colors">
+                Reset All
+              </button>
+            </div>
+
+            <div class="space-y-4">
+              <!-- Search -->
+              <div>
+                <label for="filterKeyword" class="block text-xs font-semibold text-slate-600 mb-1.5">Keyword / Skill</label>
+                <input id="filterKeyword" type="text" placeholder="e.g. Annotator, LLM, Kenya..." class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-navy-900" />
+              </div>
+
+              <!-- Geographical Region -->
+              <div>
+                <label for="filterRegion" class="block text-xs font-semibold text-slate-600 mb-1.5">Geographical Region</label>
+                <select id="filterRegion" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-navy-900">
+                  <option value="All">All Regions</option>
+                  <option value="Worldwide">Worldwide</option>
+                  <option value="Africa">Africa</option>
+                  <option value="Europe">Europe</option>
+                  <option value="Asia">Asia</option>
+                  <option value="North America">North America</option>
+                  <option value="South America">South America</option>
+                  <option value="Middle East">Middle East</option>
+                  <option value="Oceania">Oceania</option>
+                </select>
+              </div>
+
+              <!-- Country Level Filter -->
+              <div>
+                <label for="filterCountry" class="block text-xs font-semibold text-slate-600 mb-1.5">Country / Location Eligibility</label>
+                <select id="filterCountry" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-navy-900">
+                  <option value="All">All Countries</option>
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+
+              <!-- Work Mode -->
+              <div>
+                <span class="block text-xs font-semibold text-slate-600 mb-1.5">Work Mode</span>
+                <div class="grid grid-cols-2 gap-1.5" id="workModePills">
+                  <button type="button" data-mode="All" class="mode-pill active text-xs font-semibold py-2 px-2.5 rounded-lg border transition-colors bg-navy-900 text-white border-navy-900">All</button>
+                  <button type="button" data-mode="Remote" class="mode-pill text-xs font-semibold py-2 px-2.5 rounded-lg border transition-colors bg-slate-50 text-slate-700 border-slate-200 hover:border-navy-900">Remote</button>
+                  <button type="button" data-mode="Hybrid" class="mode-pill text-xs font-semibold py-2 px-2.5 rounded-lg border transition-colors bg-slate-50 text-slate-700 border-slate-200 hover:border-navy-900">Hybrid</button>
+                  <button type="button" data-mode="On-site" class="mode-pill text-xs font-semibold py-2 px-2.5 rounded-lg border transition-colors bg-slate-50 text-slate-700 border-slate-200 hover:border-navy-900">On-site</button>
+                </div>
+              </div>
+
+              <!-- Category -->
+              <div>
+                <label for="filterCategory" class="block text-xs font-semibold text-slate-600 mb-1.5">Job Category</label>
+                <select id="filterCategory" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-navy-900">
+                  <option value="All">All Categories</option>
+                  <option value="AI Training & Evaluation">AI Training &amp; Evaluation</option>
+                  <option value="Data Annotation">Data Annotation</option>
+                  <option value="Machine Learning">Machine Learning</option>
+                  <option value="AI Engineering">AI Engineering</option>
+                  <option value="AI Research">AI Research</option>
+                  <option value="AI Automation">AI Automation</option>
+                  <option value="AI Content Creation">AI Content Creation</option>
+                  <option value="Other AI Careers">Other AI Careers</option>
+                </select>
+              </div>
+
+              <!-- Employment Type -->
+              <div>
+                <label for="filterEmployment" class="block text-xs font-semibold text-slate-600 mb-1.5">Employment Type</label>
+                <select id="filterEmployment" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-navy-900">
+                  <option value="All">All Types</option>
+                  <option value="Full-time">Full-time</option>
+                  <option value="Part-time">Part-time</option>
+                  <option value="Contract">Contract</option>
+                  <option value="Freelance">Freelance / Project</option>
+                  <option value="Internship">Internship</option>
+                </select>
+              </div>
+
+              <!-- External Referral Notice -->
+              <div class="pt-3 border-t border-slate-100">
+                <p class="text-[11px] text-slate-500 leading-relaxed">
+                  <strong class="text-navy-900">Transparency Note:</strong> Nexxus AI Jobs does not collect resumes or manage applications. Clicking "Apply on Partner Site" redirects directly to the hiring partner.
+                </p>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Results Area -->
+          <div class="lg:col-span-8 xl:col-span-9">
+            <!-- Active Filters & Count Bar -->
+            <div class="bg-white rounded-xl border border-slate-200/80 px-4 py-3 mb-4 flex flex-wrap items-center justify-between gap-2">
+              <p class="text-sm text-slate-600">
+                Showing <span id="resultsCount" class="font-bold text-ink">0</span> matching opportunities
+              </p>
+              <div id="activeFilterBadges" class="flex flex-wrap items-center gap-1.5"></div>
+            </div>
+
+            <!-- Job Cards Container -->
+            <div id="jobsListContainer" class="space-y-4">
+              <!-- Rendered dynamically via JS -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyJobsState" class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center">
+              <div class="w-12 h-12 rounded-full bg-pink-50 text-pink-500 flex items-center justify-center mx-auto mb-3">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-ink">No matching AI opportunities found</h3>
+              <p class="text-sm text-slate-500 max-w-md mx-auto mt-1 mb-5">Try broadening your region, removing a country filter, or exploring Worldwide remote listings.</p>
+              <button id="emptyResetBtn" class="bg-navy-900 hover:bg-ink text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors">
+                Reset All Filters
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us & Mission Section -->
+    <section id="about" class="py-16 lg:py-20 bg-white border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Our Mission</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink mt-2 leading-tight">
+              Bridging African Youth to the Global Artificial Intelligence Economy
+            </h2>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              Artificial intelligence is reshaping every global industry—yet millions of talented young Africans face fragmented information when searching for legitimate remote and local AI roles.
+            </p>
+            <p class="text-slate-600 mt-3 leading-relaxed">
+              <strong>Nexxus AI Jobs</strong> was created as an Africa-first, globally open discovery platform. We aggregate AI roles ranging from accessible entry points like AI training, multilingual data annotation, and AI automation to advanced machine learning engineering and research—connecting users directly to partner employers worldwide.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-7">
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="w-8 h-8 rounded-lg bg-navy-900 text-white flex items-center justify-center mb-2.5">
+                  <svg class="w-4 h-4 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-sm text-ink">Africa-First, Borderless</h3>
+                <p class="text-xs text-slate-600 mt-1">Prioritizes Africa-eligible remote work while welcoming job seekers across all 8 world regions.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="w-8 h-8 rounded-lg bg-pink-500 text-white flex items-center justify-center mb-2.5">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-sm text-ink">Built to Scale</h3>
+                <p class="text-xs text-slate-600 mt-1">Modular architecture ready for our upcoming mobile app, AI Career Academy, and peer community.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Roadmap / Ecosystem Card -->
+          <div class="lg:col-span-6">
+            <div class="bg-navy-900 text-white rounded-3xl p-7 sm:p-9 relative overflow-hidden shadow-card-hover">
+              <div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-pink-500/20 blur-2xl"></div>
+              <span class="text-xs font-bold uppercase tracking-wider text-pink-400">Platform Roadmap</span>
+              <h3 class="font-display font-bold text-2xl mt-1 mb-6">Growing With Your AI Career</h3>
+
+              <div class="space-y-5 relative z-10">
+                <div class="flex gap-4">
+                  <div class="w-9 h-9 rounded-xl bg-pink-500 text-white font-bold text-sm flex items-center justify-center shrink-0">01</div>
+                  <div>
+                    <h4 class="font-display font-semibold text-base">Global AI Job Aggregation <span class="text-xs bg-white/15 text-pink-300 px-2 py-0.5 rounded-full ml-1.5">Live Now</span></h4>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1">Transparent filtering by region, country eligibility, compensation, and direct external referral links.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="w-9 h-9 rounded-xl bg-white/10 border border-white/15 text-white font-bold text-sm flex items-center justify-center shrink-0">02</div>
+                  <div>
+                    <h4 class="font-display font-semibold text-base">AI Career Academy <span class="text-xs bg-white/10 text-slate-300 px-2 py-0.5 rounded-full ml-1.5">Next Phase</span></h4>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1">Curated partner courses, certifications, and practical AI literacy pathways to boost readiness.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="w-9 h-9 rounded-xl bg-white/10 border border-white/15 text-white font-bold text-sm flex items-center justify-center shrink-0">03</div>
+                  <div>
+                    <h4 class="font-display font-semibold text-base">Nexxus Community &amp; Mobile App <span class="text-xs bg-white/10 text-slate-300 px-2 py-0.5 rounded-full ml-1.5">Upcoming</span></h4>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1">Regional AI builder circles in Lagos, Nairobi, Accra, Cape Town, Cairo &amp; Kigali plus iOS/Android job alerts.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Career Academy (Future Affiliate & Training Section) -->
+    <section id="academy" class="py-16 bg-slate-50/70 border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-pink-50 border border-pink-200 text-pink-600 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+              Future Learning &amp; Affiliate Hub
+            </div>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink">AI Career Academy</h2>
+            <p class="text-sm text-slate-600 mt-1 max-w-2xl">
+              Upskill for high-demand AI roles through vetted partner courses and certification tracks. Preview upcoming learning pathways below.
+            </p>
+          </div>
+          <button type="button" onclick="openWaitlistModal('AI Career Academy')" class="self-start md:self-auto bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-900/20 font-semibold text-sm px-4 py-2.5 rounded-xl transition-all">
+            Notify Me on Launch
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Track 1 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-card-hover transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold bg-navy-50 text-navy-900 px-2.5 py-1 rounded-lg">Beginner Friendly</span>
+                <span class="text-xs font-medium text-pink-600">Partner Track</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-ink">AI Training, RLHF &amp; Data Evaluation Essentials</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Master rubric grading, prompt evaluation, bias detection, and multimodal annotation workflows used by leading AI labs.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-500">4 Weeks &bull; Self-paced</span>
+              <button type="button" onclick="openWaitlistModal('RLHF & Data Evaluation Track')" class="font-semibold text-navy-900 hover:text-pink-600">Join Waitlist &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Track 2 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-card-hover transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold bg-navy-50 text-navy-900 px-2.5 py-1 rounded-lg">No-Code / Low-Code</span>
+                <span class="text-xs font-medium text-pink-600">Partner Track</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-ink">Practical AI Automation &amp; Agent Workflows</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Build business-ready automations using APIs, Make, n8n, and LLM orchestration for global remote clients.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-500">6 Weeks &bull; Project-Based</span>
+              <button type="button" onclick="openWaitlistModal('AI Automation Workflows')" class="font-semibold text-navy-900 hover:text-pink-600">Join Waitlist &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Track 3 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-card-hover transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold bg-navy-50 text-navy-900 px-2.5 py-1 rounded-lg">Technical</span>
+                <span class="text-xs font-medium text-pink-600">Partner Track</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-ink">Applied Machine Learning &amp; RAG Engineering</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Transition from software engineering or data analytics into production LLM systems, vector databases, and Python ML.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-500">8 Weeks &bull; Certified</span>
+              <button type="button" onclick="openWaitlistModal('Applied ML & RAG Engineering')" class="font-semibold text-navy-900 hover:text-pink-600">Join Waitlist &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Preview & Partner Opportunities -->
+    <section id="community" class="py-16 bg-white border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Community Card -->
+          <div class="rounded-3xl border border-slate-200 bg-slate-50/70 p-7 sm:p-9 flex flex-col justify-between">
+            <div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-pink-600 bg-pink-50 px-3 py-1 rounded-full border border-pink-200/70">
+                Community &bull; Coming Soon
+              </span>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink mt-4">Nexxus AI Talent Network</h2>
+              <p class="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+                Connect with African and global AI practitioners, share remote work tips, attend virtual portfolio clinics, and join city-based meetups across Nairobi, Lagos, Accra, Kigali, Cape Town, Cairo, and online worldwide.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-5">
+                <span class="text-xs font-medium bg-white border border-slate-200 px-3 py-1.5 rounded-full text-navy-900">Peer Resume Reviews</span>
+                <span class="text-xs font-medium bg-white border border-slate-200 px-3 py-1.5 rounded-full text-navy-900">Weekly AI Office Hours</span>
+                <span class="text-xs font-medium bg-white border border-slate-200 px-3 py-1.5 rounded-full text-navy-900">Regional Chapters</span>
+              </div>
+            </div>
+            <div class="mt-7">
+              <button type="button" onclick="openWaitlistModal('Nexxus AI Community')" class="inline-flex items-center gap-2 bg-navy-900 hover:bg-ink text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors">
+                <span>Request Early Community Access</span>
+                <svg class="w-4 h-4 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Partner Opportunities Card -->
+          <div id="partners" class="rounded-3xl bg-ink text-white p-7 sm:p-9 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute bottom-0 right-0 w-56 h-56 bg-pink-500/15 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10">
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-pink-300 bg-white/10 px-3 py-1 rounded-full">
+                Partner Opportunities
+              </span>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl mt-4">Syndicate Roles &amp; Partner With Nexxus</h2>
+              <p class="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
+                Are you an AI lab, data annotation provider, remote-first startup, or learning institution? Feature your open roles and route qualified candidates straight to your official application portal.
+              </p>
+              <ul class="mt-5 space-y-2 text-sm text-slate-200">
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-pink-400"></span>
+                  <span>Direct external traffic to your careers page or ATS</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-pink-400"></span>
+                  <span>Reach untapped, multilingual African &amp; global AI talent</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-pink-400"></span>
+                  <span>Affiliate course &amp; hackathon sponsorship placements</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-7 relative z-10">
+              <a href="#contact" onclick="preselectContactTopic('Partner / Job Syndication')" class="inline-flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors shadow-pink-glow">
+                <span>Become a Partner</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="py-14 bg-pink-50/70 border-b border-pink-100">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Weekly AI Digest</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink mt-1">Never Miss a Remote or Africa-Eligible AI Role</h2>
+        <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-xl mx-auto">
+          Get a curated weekly roundup of verified AI training, engineering, automation, and research jobs straight to your inbox.
+        </p>
+
+        <form id="newsletterForm" class="mt-6 flex flex-col sm:flex-row gap-2.5 max-w-lg mx-auto">
+          <input id="newsletterEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm text-ink focus:outline-none focus:border-navy-900" />
+          <button type="submit" class="bg-navy-900 hover:bg-ink text-white font-semibold text-sm px-6 py-3 rounded-xl transition-colors shrink-0">
+            Subscribe Free
+          </button>
+        </form>
+        <p id="newsletterSuccess" class="hidden text-xs font-semibold text-navy-900 mt-3 bg-white inline-block px-3 py-1.5 rounded-full border border-pink-200">
+          Subscribed! Look out for our next Monday AI Opportunities Digest.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-5">
+            <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Get In Touch</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink mt-1">Contact Nexxus AI Jobs</h2>
+            <p class="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+              Have a question about job listings, want to partner on job syndication, or interested in AI Career Academy collaborations? Reach out to our team.
+            </p>
+
+            <div class="mt-7 space-y-4 text-sm">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-navy-50 text-navy-900 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-semibold text-ink">General &amp; Partnerships</p>
+                  <p class="text-slate-600">hello@nexxusaijobs.com</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-pink-50 text-pink-600 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-semibold text-ink">Regional Presence</p>
+                  <p class="text-slate-600">Remote-first across Africa &amp; Worldwide</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="contactForm" class="bg-slate-50/80 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contactName" class="block text-xs font-semibold text-slate-600 mb-1.5">Full Name</label>
+                  <input id="contactName" type="text" required placeholder="Adaeze Okafor" class="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-navy-900" />
+                </div>
+                <div>
+                  <label for="contactEmail" class="block text-xs font-semibold text-slate-600 mb-1.5">Email Address</label>
+                  <input id="contactEmail" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-navy-900" />
+                </div>
+              </div>
+
+              <div>
+                <label for="contactTopic" class="block text-xs font-semibold text-slate-600 mb-1.5">Inquiry Type</label>
+                <select id="contactTopic" class="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-navy-900">
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="Partner / Job Syndication">Partner / Job Syndication</option>
+                  <option value="AI Career Academy Affiliate">AI Career Academy Affiliate</option>
+                  <option value="Report an Expired Listing">Report an Expired Listing</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="contactMessage" class="block text-xs font-semibold text-slate-600 mb-1.5">Message</label>
+                <textarea id="contactMessage" rows="4" required placeholder="Tell us how we can collaborate or help..." class="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-navy-900"></textarea>
+              </div>
+
+              <div class="flex items-center justify-between gap-4 pt-1">
+                <span class="text-xs text-slate-500">Note: Please do not submit job applications or CVs here.</span>
+                <button type="submit" class="bg-navy-900 hover:bg-ink text-white font-semibold text-sm px-6 py-3 rounded-xl transition-colors shrink-0">
+                  Send Message
+                </button>
+              </div>
+              <p id="contactSuccess" class="hidden text-xs font-semibold text-navy-900 bg-pink-50 border border-pink-200 px-3.5 py-2 rounded-xl">
+                Thank you! Your message has been received by the Nexxus AI Jobs team.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Professional Footer -->
+  <footer class="bg-ink text-slate-300 pt-14 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-12 border-b border-white/10">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4">
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-navy-800 border border-white/10 flex items-center justify-center relative">
+              <span class="w-2.5 h-2.5 rounded-full bg-pink-500"></span>
+            </div>
+            <span class="font-display font-extrabold text-lg text-white">Nexxus <span class="text-pink-400">AI</span> Jobs</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
+            An Africa-first, globally accessible AI job discovery &amp; aggregation platform connecting emerging talent to the global artificial intelligence economy.
+          </p>
+          <div class="mt-4 inline-flex items-center gap-2 bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg text-xs text-slate-300">
+            <span class="w-2 h-2 rounded-full bg-pink-400"></span>
+            <span>iOS &amp; Android Mobile App — In Roadmap</span>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="lg:col-span-2">
+          <h4 class="font-display font-semibold text-sm text-white mb-3">Platform</h4>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            <li><a href="#jobs-explorer" class="hover:text-pink-400 transition-colors">Browse AI Jobs</a></li>
+            <li><a href="#academy" class="hover:text-pink-400 transition-colors">AI Career Academy</a></li>
+            <li><a href="#community" class="hover:text-pink-400 transition-colors">Community</a></li>
+            <li><a href="#about" class="hover:text-pink-400 transition-colors">About &amp; Mission</a></li>
+          </ul>
+        </div>
+
+        <!-- Regions -->
+        <div class="lg:col-span-3">
+          <h4 class="font-display font-semibold text-sm text-white mb-3">Explore Regions</h4>
+          <ul class="grid grid-cols-2 gap-2 text-xs sm:text-sm">
+            <li><button type="button" onclick="jumpToRegion('Africa')" class="hover:text-pink-400 transition-colors text-left">Africa</button></li>
+            <li><button type="button" onclick="jumpToRegion('Worldwide')" class="hover:text-pink-400 transition-colors text-left">Worldwide</button></li>
+            <li><button type="button" onclick="jumpToRegion('Europe')" class="hover:text-pink-400 transition-colors text-left">Europe</button></li>
+            <li><button type="button" onclick="jumpToRegion('North America')" class="hover:text-pink-400 transition-colors text-left">North America</button></li>
+            <li><button type="button" onclick="jumpToRegion('Asia')" class="hover:text-pink-400 transition-colors text-left">Asia</button></li>
+            <li><button type="button" onclick="jumpToRegion('Middle East')" class="hover:text-pink-400 transition-colors text-left">Middle East</button></li>
+            <li><button type="button" onclick="jumpToRegion('South America')" class="hover:text-pink-400 transition-colors text-left">South America</button></li>
+            <li><button type="button" onclick="jumpToRegion('Oceania')" class="hover:text-pink-400 transition-colors text-left">Oceania</button></li>
+          </ul>
+        </div>
+
+        <!-- Partners & Legal -->
+        <div class="lg:col-span-3">
+          <h4 class="font-display font-semibold text-sm text-white mb-3">Partners &amp; Trust</h4>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            <li><a href="#partners" class="hover:text-pink-400 transition-colors">Partner Opportunities</a></li>
+            <li><a href="#contact" class="hover:text-pink-400 transition-colors">Contact Us</a></li>
+            <li class="text-slate-400 text-xs pt-1 leading-relaxed">
+              Disclaimer: Sample job listings shown in this prototype are illustrative. External links route to partner websites where applications are hosted.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; <span id="currentYear"></span> Nexxus AI Jobs. Built for Africa &amp; the Global AI Economy.</p>
+        <div class="flex items-center gap-5">
+          <a href="#about" class="hover:text-slate-300">Privacy Policy</a>
+          <a href="#about" class="hover:text-slate-300">Terms of Discovery</a>
+          <a href="#academy" class="hover:text-slate-300">Affiliate Disclosure</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Job Detail Modal -->
+  <div id="jobModal" class="hidden fixed inset-0 z-50 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="modalJobTitle">
+    <div class="fixed inset-0 bg-ink/70 backdrop-blur-sm transition-opacity" onclick="closeJobModal()"></div>
+    <div class="flex min-h-full items-center justify-center p-4">
+      <div class="relative bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8">
+        <!-- Modal Header -->
+        <div class="p-6 sm:p-7 border-b border-slate-100 flex items-start justify-between gap-4 bg-slate-50/70">
+          <div class="flex items-start gap-4">
+            <div id="modalCompanyBadge" class="w-12 h-12 rounded-2xl flex items-center justify-center font-display font-bold text-white text-base shrink-0"></div>
+            <div>
+              <span id="modalCategoryBadge" class="inline-block text-[11px] font-bold uppercase tracking-wider text-pink-600 bg-pink-50 px-2.5 py-0.5 rounded-full border border-pink-200/70 mb-1.5"></span>
+              <h3 id="modalJobTitle" class="font-display font-extrabold text-xl sm:text-2xl text-ink leading-snug"></h3>
+              <p id="modalCompanyMeta" class="text-sm text-slate-600 mt-0.5"></p>
+            </div>
+          </div>
+          <button type="button" onclick="closeJobModal()" aria-label="Close modal" class="p-2 rounded-xl text-slate-400 hover:text-ink hover:bg-slate-200/60 transition-colors">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="p-6 sm:p-7 space-y-6 max-h-[68vh] overflow-y-auto custom-scrollbar">
+          <!-- Key Attributes Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
+              <span class="block text-[11px] font-semibold text-slate-400 uppercase">Region &amp; Country</span>
+              <span id="modalLocation" class="block text-xs sm:text-sm font-semibold text-ink mt-0.5"></span>
+            </div>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
+              <span class="block text-[11px] font-semibold text-slate-400 uppercase">Work Mode</span>
+              <span id="modalWorkMode" class="block text-xs sm:text-sm font-semibold text-ink mt-0.5"></span>
+            </div>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
+              <span class="block text-[11px] font-semibold text-slate-400 uppercase">Employment</span>
+              <span id="modalEmployment" class="block text-xs sm:text-sm font-semibold text-ink mt-0.5"></span>
+            </div>
+            <div class="bg-pink-50/70 p-3 rounded-xl border border-pink-100">
+              <span class="block text-[11px] font-semibold text-pink-600 uppercase">Compensation</span>
+              <span id="modalCompensation" class="block text-xs sm:text-sm font-bold text-navy-900 mt-0.5"></span>
+            </div>
+          </div>
+
+          <!-- Eligibility Callout -->
+          <div class="bg-navy-50 border border-navy-100 rounded-xl p-3.5 text-xs sm:text-sm text-navy-900 flex items-start gap-2.5">
+            <svg class="w-5 h-5 text-pink-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <div>
+              <strong class="font-semibold">Location Eligibility:</strong>
+              <span id="modalEligibility"></span>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <div>
+            <h4 class="font-display font-bold text-sm uppercase tracking-wider text-slate-500 mb-2">Role Overview</h4>
+            <p id="modalDescription" class="text-sm text-slate-700 leading-relaxed"></p>
+          </div>
+
+          <!-- Responsibilities -->
+          <div>
+            <h4 class="font-display font-bold text-sm uppercase tracking-wider text-slate-500 mb-2">Key Responsibilities</h4>
+            <ul id="modalResponsibilities" class="list-disc pl-5 space-y-1.5 text-sm text-slate-700"></ul>
+          </div>
+
+          <!-- Skills -->
+          <div>
+            <h4 class="font-display font-bold text-sm uppercase tracking-wider text-slate-500 mb-2">Skills &amp; Qualifications</h4>
+            <div id="modalTags" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+
+        <!-- Modal Footer (External Referral CTA Only) -->
+        <div class="p-5 sm:p-6 bg-slate-50 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="text-xs text-slate-500">
+            <span class="font-semibold text-navy-900">External Referral:</span> Application takes place on <span id="modalPartnerName" class="font-semibold"></span>.
+          </div>
+          <a id="modalExternalApplyBtn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-ink text-white font-semibold text-sm px-6 py-3 rounded-xl transition-all shadow-sm">
+            <span>Apply on Partner Website</span>
+            <svg class="w-4 h-4 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Waitlist / Notification Modal (Academy & Community) -->
+  <div id="waitlistModal" class="hidden fixed inset-0 z-50 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="fixed inset-0 bg-ink/70 backdrop-blur-sm" onclick="closeWaitlistModal()"></div>
+    <div class="flex min-h-full items-center justify-center p-4">
+      <div class="relative bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200">
+        <button type="button" onclick="closeWaitlistModal()" aria-label="Close" class="absolute top-4 right-4 p-1.5 rounded-lg text-slate-400 hover:text-ink">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Early Access</span>
+        <h3 id="waitlistTitle" class="font-display font-bold text-xl text-ink mt-1">Join Waitlist</h3>
+        <p class="text-sm text-slate-600 mt-1.5">Leave your email to be notified as soon as this Nexxus AI ecosystem feature launches.</p>
+        <form id="waitlistForm" class="mt-5 space-y-3">
+          <input id="waitlistEmail" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-navy-900" />
+          <button type="submit" class="w-full bg-navy-900 hover:bg-ink text-white font-semibold text-sm py-2.5 rounded-xl transition-colors">
+            Notify Me
+          </button>
+        </form>
+        <p id="waitlistConfirmation" class="hidden text-xs font-semibold text-navy-900 bg-pink-50 border border-pink-200 px-3 py-2 rounded-lg mt-3">
+          You're on the list! We'll email you when early access opens.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script -->
+  <script>
+    // =========================================================
+    // 1. REALISTIC PROTOTYPE DATASET
+    // =========================================================
+    const JOBS_DATA = [
+      {
+        id: 1,
+        title: "AI Trainer & RLHF Specialist (Multilingual & English)",
+        company: "Outlier AI Partner Network",
+        initials: "OA",
+        color: "bg-navy-900",
+        category: "AI Training & Evaluation",
+        region: "Africa",
+        country: "Nigeria, Kenya, South Africa, Ghana",
+        countryTokens: ["Nigeria", "Kenya", "South Africa", "Ghana"],
+        workMode: "Remote",
+        employmentType: "Freelance",
+        compensation: "$18 – $40 / hr",
+        hasCompensation: true,
+        featured: true,
+        isLatestRemote: true,
+        postedDaysAgo: 1,
+        eligibilityNote: "Open to applicants residing in Nigeria, Kenya, South Africa, Ghana, Egypt, and selected global regions with strong English or African language fluency.",
+        tags: ["RLHF", "Prompt Evaluation", "Fact-Checking", "Critical Thinking"],
+        shortDescription: "Evaluate and rank large language model responses for accuracy, tone, and cultural nuance across reasoning and coding tasks.",
+        fullDescription: "Join a distributed team of domain experts and writers helping frontier AI models become safer, clearer, and more culturally accurate. Work flexibly on your own schedule from anywhere across eligible African countries.",
+        responsibilities: [
+          "Write high-quality prompts and compare model outputs against detailed evaluation rubrics.",
+          "Identify factual hallucinations, reasoning errors, and formatting flaws.",
+          "Craft ideal reference responses to train next-generation conversational AI."
+        ],
+        externalUrl: "https://outlier.ai/",
+        partnerName: "Outlier AI"
+      },
+      {
+        id: 2,
+        title: "Machine Learning Engineer (NLP & Low-Resource Languages)",
+        company: "Lelapa AI",
+        initials: "LA",
+        color: "bg-pink-600",
+        category: "Machine Learning",
+        region: "Africa",
+        country: "South Africa",
+        countryTokens: ["South Africa", "Kenya", "Nigeria"],
+        workMode: "Remote",
+        employmentType: "Full-time",
+        compensation: "$55,000 – $85,000 / yr",
+        hasCompensation: true,
+        featured: true,
+        isLatestRemote: true,
+        postedDaysAgo: 2,
+        eligibilityNote: "Remote within Africa (South Africa, Kenya, Nigeria, and African time zones preferred).",
+        tags: ["PyTorch", "Transformers", "African NLP", "Python", "Fine-tuning"],
+        shortDescription: "Build and fine-tune speech and language models tailored for African languages including isiZulu, Yoruba, Swahili, and Hausa.",
+        fullDescription: "Lelapa AI builds socially grounded AI by Africans, for Africans. As a Machine Learning Engineer, you will design efficient tokenization, dataset curation, and transformer fine-tuning pipelines for underrepresented languages.",
+        responsibilities: [
+          "Train and evaluate multilingual NLP and ASR models using PyTorch and Hugging Face.",
+          "Optimize inference latency for low-bandwidth deployment across mobile devices.",
+          "Collaborate with African linguists and research scientists on benchmark evaluations."
+        ],
+        externalUrl: "https://lelapa.ai/",
+        partnerName: "Lelapa AI Careers"
+      },
+      {
+        id: 3,
+        title: "AI Automation Specialist (n8n, Make & LLM Agents)",
+        company: "Savanna Ops Studio",
+        initials: "SO",
+        color: "bg-ink",
+        category: "AI Automation",
+        region: "Worldwide",
+        country: "Worldwide",
+        countryTokens: ["Worldwide", "Nigeria", "Kenya", "United Kingdom"],
+        workMode: "Remote",
+        employmentType: "Contract",
+        compensation: "$30 – $55 / hr",
+        hasCompensation: true,
+        featured: true,
+        isLatestRemote: true,
+        postedDaysAgo: 1,
+        eligibilityNote: "100% Worldwide Remote. Async-friendly with 3 hours overlap in WAT / EAT / UTC.",
+        tags: ["n8n", "Make.com", "OpenAI API", "Webhooks", "RAG"],
+        shortDescription: "Design end-to-end AI workflow automations for global startups—connecting CRMs, support desks, and LLM agents.",
+        fullDescription: "Help fast-moving remote startups eliminate manual operations by building reliable AI agents, automated lead enrichment pipelines, and internal knowledge assistants.",
+        responsibilities: [
+          "Architect multi-step automations in n8n and Make integrating LLM APIs.",
+          "Implement guardrails, error handling, and webhook logging for production reliability.",
+          "Document workflows and deliver clear Loom walkthroughs for client teams."
+        ],
+        externalUrl: "https://www.turing.com/",
+        partnerName: "Savanna Ops via Partner Portal"
+      },
+      {
+        id: 4,
+        title: "Computer Vision Data Annotator (AgriTech & Geospatial)",
+        company: "KiliGeo Insights",
+        initials: "KG",
+        color: "bg-navy-700",
+        category: "Data Annotation",
+        region: "Africa",
+        country: "Kenya",
+        countryTokens: ["Kenya", "Rwanda", "Uganda", "Remote"],
+        workMode: "Hybrid",
+        employmentType: "Full-time",
+        compensation: "$700 – $1,100 / mo",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: false,
+        postedDaysAgo: 3,
+        eligibilityNote: "Hybrid in Nairobi, Kenya with remote flexibility within East Africa.",
+        tags: ["Polygon Labeling", "CVAT", "Satellite Imagery", "QA"],
+        shortDescription: "Label drone and satellite imagery to train crop-health and climate resilience AI models across East Africa.",
+        fullDescription: "Work alongside GIS analysts and machine learning teams to produce gold-standard segmentation masks and bounding boxes for agricultural yield forecasting.",
+        responsibilities: [
+          "Annotate high-resolution aerial imagery using CVAT and Label Studio.",
+          "Maintain 98%+ inter-annotator agreement across weekly quality audits.",
+          "Flag edge cases in cloud cover, irrigation boundaries, and crop disease patterns."
+        ],
+        externalUrl: "https://www.andela.com/",
+        partnerName: "KiliGeo Partner Portal"
+      },
+      {
+        id: 5,
+        title: "Full-Stack AI Engineer (RAG & TypeScript)",
+        company: "InstaDeep Partner Labs",
+        initials: "ID",
+        color: "bg-navy-900",
+        category: "AI Engineering",
+        region: "Europe",
+        country: "United Kingdom",
+        countryTokens: ["United Kingdom", "France", "Tunisia", "Nigeria"],
+        workMode: "Hybrid",
+        employmentType: "Full-time",
+        compensation: "$85,000 – $125,000 / yr",
+        hasCompensation: true,
+        featured: true,
+        isLatestRemote: false,
+        postedDaysAgo: 4,
+        eligibilityNote: "Hybrid in London or Paris, with select remote hubs in Tunis and Lagos.",
+        tags: ["TypeScript", "Next.js", "Python", "FastAPI", "Vector DB"],
+        shortDescription: "Build production enterprise AI interfaces, streaming agent dashboards, and retrieval pipelines.",
+        fullDescription: "Join an international AI engineering team delivering decision-making systems in biotech, energy, and logistics.",
+        responsibilities: [
+          "Develop responsive web applications connected to Python ML microservices.",
+          "Optimize semantic search and retrieval-augmented generation (RAG) latency.",
+          "Collaborate closely with research scientists to productize novel models."
+        ],
+        externalUrl: "https://www.instadeep.com/careers/",
+        partnerName: "InstaDeep Careers"
+      },
+      {
+        id: 6,
+        title: "AI Content Creator & Prompt Strategist",
+        company: "CrestWave Media",
+        initials: "CW",
+        color: "bg-pink-500",
+        category: "AI Content Creation",
+        region: "Worldwide",
+        country: "Worldwide",
+        countryTokens: ["Worldwide", "Ghana", "Nigeria", "United States"],
+        workMode: "Remote",
+        employmentType: "Part-time",
+        compensation: "$1,800 – $2,800 / mo",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: true,
+        postedDaysAgo: 2,
+        eligibilityNote: "Open globally—strong portfolio in generative video, audio, and editorial workflows required.",
+        tags: ["Midjourney", "Runway", "Editorial AI", "Storyboarding"],
+        shortDescription: "Produce high-converting educational explainers, brand visuals, and AI-assisted video campaigns.",
+        fullDescription: "Combine human storytelling craft with generative AI creative tools to help SaaS and edtech brands scale visual communication.",
+        responsibilities: [
+          "Design consistent brand visual systems using Midjourney and Adobe Firefly.",
+          "Direct short-form AI-assisted video explainers and motion concepts.",
+          "Maintain strict ethical licensing and originality standards."
+        ],
+        externalUrl: "https://weworkremotely.com/",
+        partnerName: "CrestWave Careers"
+      },
+      {
+        id: 7,
+        title: "Junior AI Research Scientist (Reinforcement Learning)",
+        company: "DeepHorizon Research",
+        initials: "DH",
+        color: "bg-ink",
+        category: "AI Research",
+        region: "North America",
+        country: "Canada",
+        countryTokens: ["Canada", "United States"],
+        workMode: "On-site",
+        employmentType: "Full-time",
+        compensation: "$115,000 – $145,000 / yr",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: false,
+        postedDaysAgo: 5,
+        eligibilityNote: "On-site in Toronto, Canada. Visa sponsorship considered for exceptional graduates.",
+        tags: ["Reinforcement Learning", "JAX", "PyTorch", "Publications"],
+        shortDescription: "Investigate multi-agent reasoning, reward modeling, and alignment techniques in simulated environments.",
+        fullDescription: "Collaborate with senior researchers to publish foundational papers and advance open-weight model capabilities.",
+        responsibilities: [
+          "Design scalable RL experiments in JAX and PyTorch.",
+          "Co-author papers for NeurIPS, ICML, and ICLR.",
+          "Benchmark safety and alignment trade-offs across model sizes."
+        ],
+        externalUrl: "https://huggingface.co/jobs",
+        partnerName: "DeepHorizon Careers"
+      },
+      {
+        id: 8,
+        title: "Audio & Speech Data Annotator (African Accents)",
+        company: "VoxGlobal Speech",
+        initials: "VG",
+        color: "bg-navy-800",
+        category: "Data Annotation",
+        region: "Africa",
+        country: "Ghana",
+        countryTokens: ["Ghana", "Nigeria", "Egypt", "Rwanda"],
+        workMode: "Remote",
+        employmentType: "Part-time",
+        compensation: "$12 – $22 / hr",
+        hasCompensation: true,
+        featured: true,
+        isLatestRemote: true,
+        postedDaysAgo: 1,
+        eligibilityNote: "Remote across Ghana, Nigeria, Rwanda, Egypt, and Kenya. Quiet recording environment needed.",
+        tags: ["Transcription", "ASR", "Phonetics", "Quality Review"],
+        shortDescription: "Transcribe and validate English, Pidgin, Twi, and Arabic voice clips to make voice AI inclusive of African accents.",
+        fullDescription: "Help eliminate voice-recognition bias by transcribing natural conversational audio and verifying timestamp alignments.",
+        responsibilities: [
+          "Transcribe short audio clips with 99% spelling and punctuation accuracy.",
+          "Tag speaker turns, background noise, and code-switching segments.",
+          "Complete minimum 10 flexible hours per week."
+        ],
+        externalUrl: "https://www.dataannotation.tech/",
+        partnerName: "VoxGlobal Partner Board"
+      },
+      {
+        id: 9,
+        title: "AI Product Manager — Fintech Risk & Fraud",
+        company: "NilePay Technologies",
+        initials: "NP",
+        color: "bg-navy-900",
+        category: "Other AI Careers",
+        region: "Middle East",
+        country: "United Arab Emirates",
+        countryTokens: ["United Arab Emirates", "Egypt", "Saudi Arabia"],
+        workMode: "Hybrid",
+        employmentType: "Full-time",
+        compensation: "Competitive / Unlisted",
+        hasCompensation: false,
+        featured: false,
+        isLatestRemote: false,
+        postedDaysAgo: 6,
+        eligibilityNote: "Hybrid in Dubai, UAE with frequent collaboration with engineering hubs in Cairo and Riyadh.",
+        tags: ["AI Product", "Fraud ML", "Fintech", "Model Governance"],
+        shortDescription: "Lead the roadmap for real-time machine learning fraud scoring across cross-border payments.",
+        fullDescription: "Bridge business compliance, data science, and mobile product teams to deploy explainable AI risk models.",
+        responsibilities: [
+          "Define KPIs for precision, recall, and false-positive reduction.",
+          "Partner with compliance teams on AI explainability and audit readiness.",
+          "Prioritize experimentation backlogs across MENA payment corridors."
+        ],
+        externalUrl: "https://wellfound.com/",
+        partnerName: "NilePay Careers"
+      },
+      {
+        id: 10,
+        title: "AI Engineering Intern (Summer/Fall Cohort)",
+        company: "Kigali Innovation Lab",
+        initials: "KI",
+        color: "bg-pink-600",
+        category: "AI Engineering",
+        region: "Africa",
+        country: "Rwanda",
+        countryTokens: ["Rwanda", "Kenya", "Nigeria", "Uganda"],
+        workMode: "Remote",
+        employmentType: "Internship",
+        compensation: "$650 / mo Paid Stipend",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: true,
+        postedDaysAgo: 2,
+        eligibilityNote: "Open to university students and recent graduates residing in Africa.",
+        tags: ["Python", "LangChain", "APIs", "Git"],
+        shortDescription: "Paid 12-week remote mentorship & engineering internship building civic-tech AI assistants.",
+        fullDescription: "Gain hands-on experience shipping real-world AI tools for healthcare triage and educational tutoring alongside senior engineers.",
+        responsibilities: [
+          "Build evaluation test suites for civic-tech chatbots.",
+          "Write clean Python services and participate in weekly code reviews.",
+          "Present a capstone demo to partner founders."
+        ],
+        externalUrl: "https://www.alxafrica.com/",
+        partnerName: "Kigali Innovation Portal"
+      },
+      {
+        id: 11,
+        title: "Senior MLOps & Inference Infrastructure Engineer",
+        company: "CloudScale Compute",
+        initials: "CS",
+        color: "bg-ink",
+        category: "AI Engineering",
+        region: "Asia",
+        country: "Singapore",
+        countryTokens: ["Singapore", "India", "Worldwide"],
+        workMode: "Remote",
+        employmentType: "Full-time",
+        compensation: "$110,000 – $155,000 / yr",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: true,
+        postedDaysAgo: 4,
+        eligibilityNote: "Remote across APAC time zones (Singapore, India, Philippines, Indonesia).",
+        tags: ["Kubernetes", "vLLM", "CUDA", "Terraform", "GPU Clusters"],
+        shortDescription: "Scale high-throughput GPU inference clusters running open-weight LLMs with sub-second latency.",
+        fullDescription: "Architect resilient Kubernetes orchestration and observability for multi-tenant model serving.",
+        responsibilities: [
+          "Optimize vLLM and TensorRT-LLM serving throughput and GPU utilization.",
+          "Automate model CI/CD, canary rollouts, and autoscaling policies.",
+          "Troubleshoot distributed training and inference bottlenecks."
+        ],
+        externalUrl: "https://remoteok.com/",
+        partnerName: "CloudScale Careers"
+      },
+      {
+        id: 12,
+        title: "AI Safety & Red-Teaming Evaluator",
+        company: "Veritas Alignment",
+        initials: "VA",
+        color: "bg-navy-700",
+        category: "AI Training & Evaluation",
+        region: "Worldwide",
+        country: "Worldwide",
+        countryTokens: ["Worldwide", "Nigeria", "South Africa", "Brazil", "Germany"],
+        workMode: "Remote",
+        employmentType: "Contract",
+        compensation: "$35 – $65 / hr",
+        hasCompensation: true,
+        featured: true,
+        isLatestRemote: true,
+        postedDaysAgo: 1,
+        eligibilityNote: "Open Worldwide. Diverse cultural and linguistic backgrounds strongly encouraged.",
+        tags: ["Red Teaming", "AI Safety", "Adversarial Prompting", "Policy"],
+        shortDescription: "Stress-test frontier AI systems for jailbreaks, misinformation risks, and regional cultural blind spots.",
+        fullDescription: "Work on high-impact trust and safety evaluations ensuring AI deployments remain robust across global contexts.",
+        responsibilities: [
+          "Conduct structured adversarial testing across text and multimodal models.",
+          "Document failure modes with reproducible severity classifications.",
+          "Collaborate with safety researchers to refine evaluation taxonomies."
+        ],
+        externalUrl: "https://scale.com/careers",
+        partnerName: "Veritas Partner Site"
+      },
+      {
+        id: 13,
+        title: "Applied AI Researcher — Climate & Energy",
+        company: "AndesGreen AI",
+        initials: "AG",
+        color: "bg-navy-900",
+        category: "AI Research",
+        region: "South America",
+        country: "Brazil",
+        countryTokens: ["Brazil", "Colombia", "Chile"],
+        workMode: "Hybrid",
+        employmentType: "Full-time",
+        compensation: "$60,000 – $90,000 / yr",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: false,
+        postedDaysAgo: 7,
+        eligibilityNote: "Hybrid in São Paulo, Brazil or remote within South America.",
+        tags: ["Time Series", "Forecasting", "PyTorch", "Climate Tech"],
+        shortDescription: "Develop spatiotemporal forecasting models for renewable grid balancing and deforestation monitoring.",
+        fullDescription: "Combine satellite data and weather telemetry to improve clean energy dispatch across Latin America.",
+        responsibilities: [
+          "Build graph and transformer forecasting architectures.",
+          "Validate model predictions against historical grid datasets.",
+          "Publish open benchmarks with university research partners."
+        ],
+        externalUrl: "https://climatebase.org/",
+        partnerName: "AndesGreen Careers"
+      },
+      {
+        id: 14,
+        title: "AI Ethics & Governance Analyst",
+        company: "Meridian Policy Group",
+        initials: "MP",
+        color: "bg-pink-500",
+        category: "Other AI Careers",
+        region: "Europe",
+        country: "Germany",
+        countryTokens: ["Germany", "United Kingdom", "Worldwide"],
+        workMode: "Remote",
+        employmentType: "Full-time",
+        compensation: "€62,000 – €80,000 / yr",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: true,
+        postedDaysAgo: 3,
+        eligibilityNote: "Remote within EU / UK or overlapping CET working hours.",
+        tags: ["EU AI Act", "AI Governance", "Risk Audits", "Policy"],
+        shortDescription: "Advise organizations on algorithmic impact assessments, model cards, and global AI regulatory compliance.",
+        fullDescription: "Support international teams building responsible AI governance frameworks aligned with EU AI Act and African Union AI Strategy principles.",
+        responsibilities: [
+          "Perform model risk assessments and documentation audits.",
+          "Translate emerging AI regulations into engineering checklists.",
+          "Facilitate stakeholder workshops on fairness and transparency."
+        ],
+        externalUrl: "https://ai-jobs.net/",
+        partnerName: "Meridian Careers"
+      },
+      {
+        id: 15,
+        title: "Machine Learning Data Scientist (Healthcare)",
+        company: "Southern Cross BioAI",
+        initials: "SC",
+        color: "bg-navy-800",
+        category: "Machine Learning",
+        region: "Oceania",
+        country: "Australia",
+        countryTokens: ["Australia", "New Zealand"],
+        workMode: "Hybrid",
+        employmentType: "Full-time",
+        compensation: "AUD $120,000 – $150,000 / yr",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: false,
+        postedDaysAgo: 5,
+        eligibilityNote: "Hybrid in Melbourne or Sydney, Australia.",
+        tags: ["Scikit-learn", "Biomedical ML", "SQL", "Explainable AI"],
+        shortDescription: "Build diagnostic triage and clinical NLP models with strict healthcare privacy safeguards.",
+        fullDescription: "Partner with clinicians and data engineers to turn unstructured clinical notes into actionable early-detection insights.",
+        responsibilities: [
+          "Train and calibrate tabular and clinical NLP models.",
+          "Ensure HIPAA/Australian Privacy Principles compliance across pipelines.",
+          "Communicate model limitations clearly to medical advisory boards."
+        ],
+        externalUrl: "https://www.seek.com.au/",
+        partnerName: "Southern Cross Careers"
+      },
+      {
+        id: 16,
+        title: "AI Business Automation Consultant",
+        company: "CairoScale Digital",
+        initials: "CD",
+        color: "bg-ink",
+        category: "AI Automation",
+        region: "Africa",
+        country: "Egypt",
+        countryTokens: ["Egypt", "Nigeria", "UAE", "Remote"],
+        workMode: "Remote",
+        employmentType: "Contract",
+        compensation: "$2,200 – $3,500 / mo",
+        hasCompensation: true,
+        featured: false,
+        isLatestRemote: true,
+        postedDaysAgo: 2,
+        eligibilityNote: "Remote across Egypt, North Africa, and EMEA time zones.",
+        tags: ["Zapier", "Make", "Custom GPTs", "CRM Automation"],
+        shortDescription: "Audit SMEs across Africa and MENA and implement practical AI customer support and back-office automations.",
+        fullDescription: "Help growing digital businesses cut repetitive admin hours in half using tailored AI assistants and no-code pipelines.",
+        responsibilities: [
+          "Run discovery audits to identify high-ROI automation candidates.",
+          "Deploy WhatsApp, email, and helpdesk AI triage workflows.",
+          "Train client staff on prompt best practices and monitoring."
+        ],
+        externalUrl: "https://remotive.com/",
+        partnerName: "CairoScale Portal"
+      }
+    ];
+
+    const CATEGORIES_META = [
+      { name: "AI Training & Evaluation", desc: "RLHF, prompt grading & safety reviews", icon: "sparkles" },
+      { name: "Data Annotation", desc: "Text, audio, image & video labeling", icon: "tag" },
+      { name: "Machine Learning", desc: "Model training, NLP & predictive ML", icon: "cpu" },
+      { name: "AI Engineering", desc: "LLM apps, RAG, MLOps & APIs", icon: "code" },
+      { name: "AI Research", desc: "Foundational science & alignment", icon: "beaker" },
+      { name: "AI Automation", desc: "No-code agents, n8n & workflows", icon: "bolt" },
+      { name: "AI Content Creation", desc: "Generative design, video & copy", icon: "pen" },
+      { name: "Other AI Careers", desc: "AI product, ethics, policy & ops", icon: "briefcase" }
+    ];
+
+    const COUNTRIES_LIST = [
+      "Worldwide",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Egypt",
+      "Rwanda",
+      "Uganda",
+      "United Kingdom",
+      "Germany",
+      "United States",
+      "Canada",
+      "United Arab Emirates",
+      "Singapore",
+      "India",
+      "Brazil",
+      "Australia"
+    ];
+
+    // =========================================================
+    // 2. APPLICATION STATE
+    // =========================================================
+    const state = {
+      keyword: "",
+      region: "All",
+      country: "All",
+      workMode: "All",
+      category: "All",
+      employmentType: "All",
+      sortBy: "featured"
+    };
+
+    // DOM Elements
+    const el = {
+      featuredGrid: document.getElementById("featuredJobsGrid"),
+      categoriesGrid: document.getElementById("categoriesGrid"),
+      latestRemoteGrid: document.getElementById("latestRemoteGrid"),
+      jobsListContainer: document.getElementById("jobsListContainer"),
+      emptyJobsState: document.getElementById("emptyJobsState"),
+      resultsCount: document.getElementById("resultsCount"),
+      activeFilterBadges: document.getElementById("activeFilterBadges"),
+      filterKeyword: document.getElementById("filterKeyword"),
+      filterRegion: document.getElementById("filterRegion"),
+      filterCountry: document.getElementById("filterCountry"),
+      filterCategory: document.getElementById("filterCategory"),
+      filterEmployment: document.getElementById("filterEmployment"),
+      sortSelect: document.getElementById("sortSelect"),
+      workModePills: document.querySelectorAll(".mode-pill"),
+      heroSearchForm: document.getElementById("heroSearchForm"),
+      heroKeywordInput: document.getElementById("heroKeywordInput"),
+      heroRegionSelect: document.getElementById("heroRegionSelect"),
+      heroWorkModeSelect: document.getElementById("heroWorkModeSelect")
+    };
+
+    // =========================================================
+    // 3. INITIALIZATION & RENDERING
+    // =========================================================
+    function init() {
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+      populateCountries();
+      renderFeaturedJobs();
+      renderCategories();
+      renderLatestRemoteJobs();
+      renderFilteredJobs();
+      bindEvents();
+    }
+
+    function populateCountries() {
+      COUNTRIES_LIST.forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        el.filterCountry.appendChild(opt);
+      });
+    }
+
+    function getCategoryIcon(type) {
+      const icons = {
+        sparkles: `<path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />`,
+        tag: `<path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />`,
+        cpu: `<path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />`,
+        code: `<path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />`,
+        beaker: `<path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />`,
+        bolt: `<path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />`,
+        pen: `<path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />`,
+        briefcase: `<path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />`
+      };
+      return icons[type] || icons.briefcase;
+    }
+
+    function renderFeaturedJobs() {
+      const featured = JOBS_DATA.filter(j => j.featured).slice(0, 6);
+      el.featuredGrid.innerHTML = featured.map(job => `
+        <article class="bg-white rounded-2xl border border-slate-200/90 p-5 flex flex-col justify-between hover:shadow-card-hover hover:border-pink-300/80 transition-all group cursor-pointer" onclick="openJobModal(${job.id})">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl ${job.color} text-white font-display font-bold text-sm flex items-center justify-center shrink-0">
+                  ${job.initials}
+                </div>
+                <div>
+                  <span class="text-[11px] font-semibold text-pink-600 uppercase tracking-wide">${job.category}</span>
+                  <h3 class="font-display font-bold text-base text-ink group-hover:text-navy-900 leading-snug">${job.title}</h3>
+                  <p class="text-xs text-slate-500 mt-0.5">${job.company}</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 line-clamp-2 mb-4">${job.shortDescription}</p>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-1.5 mb-4">
+              <span class="text-[11px] font-semibold bg-navy-50 text-navy-900 px-2.5 py-1 rounded-full">${job.region}: ${job.country}</span>
+              <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full">${job.workMode}</span>
+              <span class="text-[11px] font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full">${job.employmentType}</span>
+            </div>
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="font-bold text-navy-900">${job.compensation}</span>
+              <span class="font-semibold text-pink-600 group-hover:translate-x-0.5 transition-transform">View &amp; Refer &rarr;</span>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderCategories() {
+      el.categoriesGrid.innerHTML = CATEGORIES_META.map(cat => {
+        const count = JOBS_DATA.filter(j => j.category === cat.name).length;
+        return `
+          <button type="button" onclick="selectCategory('${cat.name.replace(/'/g, "\\'")}')" class="text-left p-5 rounded-2xl bg-slate-50/80 hover:bg-white border border-slate-200/80 hover:border-pink-300 hover:shadow-soft transition-all group">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900 text-navy-900 flex items-center justify-center transition-colors">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                  ${getCategoryIcon(cat.icon)}
+                </svg>
+              </div>
+              <span class="text-xs font-bold text-pink-600 bg-pink-50 px-2.5 py-1 rounded-full">${count} ${count === 1 ? 'Role' : 'Roles'}</span>
+            </div>
+            <h3 class="font-display font-bold text-sm sm:text-base text-ink group-hover:text-navy-900">${cat.name}</h3>
+            <p class="text-xs text-slate-500 mt-1">${cat.desc}</p>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderLatestRemoteJobs() {
+      const remoteJobs = JOBS_DATA.filter(j => j.workMode === "Remote").slice(0, 3);
+      el.latestRemoteGrid.innerHTML = remoteJobs.map(job => `
+        <div class="bg-white/10 hover:bg-white/15 border border-white/15 rounded-2xl p-5 transition-all cursor-pointer flex flex-col justify-between" onclick="openJobModal(${job.id})">
+          <div>
+            <div class="flex items-center justify-between text-xs text-pink-300 font-semibold mb-2">
+              <span>${job.category}</span>
+              <span>${job.postedDaysAgo === 1 ? 'Today' : job.postedDaysAgo + 'd ago'}</span>
+            </div>
+            <h3 class="font-display font-bold text-base text-white leading-snug">${job.title}</h3>
+            <p class="text-xs text-slate-300 mt-1">${job.company} &bull; ${job.country}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="font-semibold text-white">${job.compensation}</span>
+            <span class="text-pink-300 font-semibold">Open Details &nearr;</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function getFilteredJobs() {
+      let list = JOBS_DATA.filter(job => {
+        // Keyword match
+        if (state.keyword.trim()) {
+          const q = state.keyword.toLowerCase();
+          const haystack = `${job.title} ${job.company} ${job.category} ${job.country} ${job.region} ${job.shortDescription} ${job.tags.join(" ")}`.toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        // Region match
+        if (state.region !== "All") {
+          // Include Worldwide roles when searching Africa? Only exact region unless Worldwide is selected,
+          // OR keep strict region filter so users get clear expected results:
+          if (job.region !== state.region) return false;
+        }
+        // Country match
+        if (state.country !== "All") {
+          const matchesCountry = job.countryTokens.includes(state.country) || job.country.toLowerCase().includes(state.country.toLowerCase());
+          if (!matchesCountry) return false;
+        }
+        // Work Mode
+        if (state.workMode !== "All" && job.workMode !== state.workMode) return false;
+        // Category
+        if (state.category !== "All" && job.category !== state.category) return false;
+        // Employment Type
+        if (state.employmentType !== "All" && job.employmentType !== state.employmentType) return false;
+
+        return true;
+      });
+
+      // Sorting
+      if (state.sortBy === "featured") {
+        list.sort((a, b) => Number(b.featured) - Number(a.featured) || a.postedDaysAgo - b.postedDaysAgo);
+      } else if (state.sortBy === "newest") {
+        list.sort((a, b) => a.postedDaysAgo - b.postedDaysAgo);
+      } else if (state.sortBy === "compensation") {
+        list.sort((a, b) => Number(b.hasCompensation) - Number(a.hasCompensation) || a.postedDaysAgo - b.postedDaysAgo);
+      }
+      return list;
+    }
+
+    function renderFilteredJobs() {
+      const jobs = getFilteredJobs();
+      el.resultsCount.textContent = jobs.length;
+      renderActiveFilterBadges();
+
+      if (jobs.length === 0) {
+        el.jobsListContainer.innerHTML = "";
+        el.emptyJobsState.classList.remove("hidden");
+        return;
+      }
+
+      el.emptyJobsState.classList.add("hidden");
+      el.jobsListContainer.innerHTML = jobs.map(job => `
+        <article class="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 hover:shadow-card-hover hover:border-navy-900/30 transition-all">
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl ${job.color} text-white font-display font-bold text-sm flex items-center justify-center shrink-0">
+                ${job.initials}
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-pink-600 bg-pink-50 px-2 py-0.5 rounded-full">${job.category}</span>
+                  ${job.featured ? `<span class="text-[11px] font-semibold text-navy-900 bg-navy-50 px-2 py-0.5 rounded-full">Featured</span>` : ""}
+                  <span class="text-xs text-slate-400">${job.postedDaysAgo === 1 ? 'Posted today' : job.postedDaysAgo + 'd ago'}</span>
+                </div>
+                <h3 onclick="openJobModal(${job.id})" class="font-display font-bold text-lg text-ink hover:text-pink-600 cursor-pointer transition-colors">
+                  ${job.title}
+                </h3>
+                <p class="text-xs sm:text-sm font-medium text-slate-600 mt-0.5">${job.company}</p>
+              </div>
+            </div>
+
+            <div class="sm:text-right shrink-0">
+              <span class="inline-block text-xs sm:text-sm font-bold text-navy-900 bg-slate-100 px-3 py-1 rounded-lg">${job.compensation}</span>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">${job.shortDescription}</p>
+
+          <div class="flex flex-wrap items-center gap-2 mt-4">
+            <span class="inline-flex items-center gap-1 text-xs font-medium bg-navy-50 text-navy-900 px-2.5 py-1 rounded-lg">
+              <svg class="w-3.5 h-3.5 text-pink-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              </svg>
+              ${job.region} &bull; ${job.country}
+            </span>
+            <span class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">${job.workMode}</span>
+            <span class="text-xs font-medium bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">${job.employmentType}</span>
+            ${job.tags.slice(0, 3).map(t => `<span class="text-xs text-slate-500 border border-slate-200 px-2.5 py-1 rounded-lg">${t}</span>`).join("")}
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p class="text-xs text-slate-500">
+              <strong class="text-slate-700">Eligibility:</strong> ${job.eligibilityNote}
+            </p>
+            <div class="flex items-center gap-2.5 shrink-0">
+              <button type="button" onclick="openJobModal(${job.id})" class="text-xs font-semibold text-navy-900 hover:text-pink-600 px-3 py-2 rounded-xl border border-slate-200 hover:border-pink-300 transition-colors">
+                Role Details
+              </button>
+              <a href="${job.externalUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-navy-900 hover:bg-ink text-white text-xs font-semibold px-4 py-2 rounded-xl transition-colors">
+                <span>Apply on Partner Site</span>
+                <svg class="w-3.5 h-3.5 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderActiveFilterBadges() {
+      const badges = [];
+      if (state.keyword) badges.push({ key: "keyword", label: `"${state.keyword}"` });
+      if (state.region !== "All") badges.push({ key: "region", label: `Region: ${state.region}` });
+      if (state.country !== "All") badges.push({ key: "country", label: `Country: ${state.country}` });
+      if (state.workMode !== "All") badges.push({ key: "workMode", label: state.workMode });
+      if (state.category !== "All") badges.push({ key: "category", label: state.category });
+      if (state.employmentType !== "All") badges.push({ key: "employmentType", label: state.employmentType });
+
+      el.activeFilterBadges.innerHTML = badges.map(b => `
+        <button type="button" onclick="clearSingleFilter('${b.key}')" class="inline-flex items-center gap-1 text-xs font-semibold bg-pink-50 text-pink-600 border border-pink-200 px-2.5 py-1 rounded-full hover:bg-pink-100">
+          <span>${b.label}</span>
+          <span>&times;</span>
+        </button>
+      `).join("");
+    }
+
+    // =========================================================
+    // 4. EVENT HANDLERS & FILTER SYNC
+    // =========================================================
+    function bindEvents() {
+      // Mobile menu
+      const mobileBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      mobileBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach(link => {
+        link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+      });
+
+      // Hero search submit
+      el.heroSearchForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        state.keyword = el.heroKeywordInput.value;
+        state.region = el.heroRegionSelect.value;
+        state.workMode = el.heroWorkModeSelect.value;
+        syncInputsFromState();
+        renderFilteredJobs();
+        document.getElementById("jobs-explorer").scrollIntoView({ behavior: "smooth" });
+      });
+
+      // Quick chips
+      document.querySelectorAll(".quick-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          resetAllFilters(false);
+          const type = btn.dataset.quickFilter;
+          if (type === "africa-remote") {
+            state.region = "Africa";
+            state.workMode = "Remote";
+          } else if (type === "training") {
+            state.category = "AI Training & Evaluation";
+          } else if (type === "worldwide") {
+            state.region = "Worldwide";
+            state.workMode = "Remote";
+          } else if (type === "engineering") {
+            state.category = "AI Engineering";
+          }
+          syncInputsFromState();
+          renderFilteredJobs();
+          document.getElementById("jobs-explorer").scrollIntoView({ behavior: "smooth" });
+        });
+      });
+
+      // Remote-only strip button
+      document.getElementById("filterRemoteOnlyBtn").addEventListener("click", () => {
+        resetAllFilters(false);
+        state.workMode = "Remote";
+        syncInputsFromState();
+        renderFilteredJobs();
+        document.getElementById("jobs-explorer").scrollIntoView({ behavior: "smooth" });
+      });
+
+      // Sidebar controls
+      el.filterKeyword.addEventListener("input", (e) => {
+        state.keyword = e.target.value;
+        renderFilteredJobs();
+      });
+      el.filterRegion.addEventListener("change", (e) => {
+        state.region = e.target.value;
+        renderFilteredJobs();
+      });
+      el.filterCountry.addEventListener("change", (e) => {
+        state.country = e.target.value;
+        renderFilteredJobs();
+      });
+      el.filterCategory.addEventListener("change", (e) => {
+        state.category = e.target.value;
+        renderFilteredJobs();
+      });
+      el.filterEmployment.addEventListener("change", (e) => {
+        state.employmentType = e.target.value;
+        renderFilteredJobs();
+      });
+      el.sortSelect.addEventListener("change", (e) => {
+        state.sortBy = e.target.value;
+        renderFilteredJobs();
+      });
+
+      el.workModePills.forEach(pill => {
+        pill.addEventListener("click", () => {
+          state.workMode = pill.dataset.mode;
+          updateWorkModePillsUI();
+          renderFilteredJobs();
+        });
+      });
+
+      document.getElementById("clearFiltersBtn").addEventListener("click", () => resetAllFilters(true));
+      document.getElementById("emptyResetBtn").addEventListener("click", () => resetAllFilters(true));
+
+      // Newsletter form
+      document.getElementById("newsletterForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        document.getElementById("newsletterEmail").value = "";
+        document.getElementById("newsletterSuccess").classList.remove("hidden");
+      });
+
+      // Contact form
+      document.getElementById("contactForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        e.target.reset();
+        document.getElementById("contactSuccess").classList.remove("hidden");
+      });
+
+      // Waitlist form
+      document.getElementById("waitlistForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        document.getElementById("waitlistEmail").value = "";
+        document.getElementById("waitlistConfirmation").classList.remove("hidden");
+      });
+
+      // Escape key closes modals
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeJobModal();
+          closeWaitlistModal();
+        }
+      });
+    }
+
+    function updateWorkModePillsUI() {
+      el.workModePills.forEach(pill => {
+        const isActive = pill.dataset.mode === state.workMode;
+        if (isActive) {
+          pill.className = "mode-pill active text-xs font-semibold py-2 px-2.5 rounded-lg border transition-colors bg-navy-900 text-white border-navy-900";
+        } else {
+          pill.className = "mode-pill text-xs font-semibold py-2 px-2.5 rounded-lg border transition-colors bg-slate-50 text-slate-700 border-slate-200 hover:border-navy-900";
+        }
+      });
+    }
+
+    function syncInputsFromState() {
+      el.filterKeyword.value = state.keyword;
+      el.filterRegion.value = state.region;
+      el.filterCountry.value = state.country;
+      el.filterCategory.value = state.category;
+      el.filterEmployment.value = state.employmentType;
+      updateWorkModePillsUI();
+    }
+
+    function resetAllFilters(shouldRender = true) {
+      state.keyword = "";
+      state.region = "All";
+      state.country = "All";
+      state.workMode = "All";
+      state.category = "All";
+      state.employmentType = "All";
+      el.heroKeywordInput.value = "";
+      el.heroRegionSelect.value = "All";
+      el.heroWorkModeSelect.value = "All";
+      syncInputsFromState();
+      if (shouldRender) renderFilteredJobs();
+    }
+
+    window.clearSingleFilter = function(key) {
+      if (key === "keyword") state.keyword = "";
+      else state[key] = "All";
+      syncInputsFromState();
+      renderFilteredJobs();
+    };
+
+    window.selectCategory = function(categoryName) {
+      resetAllFilters(false);
+      state.category = categoryName;
+      syncInputsFromState();
+      renderFilteredJobs();
+      document.getElementById("jobs-explorer").scrollIntoView({ behavior: "smooth" });
+    };
+
+    window.jumpToRegion = function(regionName) {
+      resetAllFilters(false);
+      state.region = regionName;
+      syncInputsFromState();
+      renderFilteredJobs();
+      document.getElementById("jobs-explorer").scrollIntoView({ behavior: "smooth" });
+    };
+
+    window.preselectContactTopic = function(topic) {
+      const select = document.getElementById("contactTopic");
+      select.value = topic;
+    };
+
+    // =========================================================
+    // 5. MODALS (JOB DETAILS & WAITLIST)
+    // =========================================================
+    window.openJobModal = function(jobId) {
+      const job = JOBS_DATA.find(j => j.id === jobId);
+      if (!job) return;
+
+      const badge = document.getElementById("modalCompanyBadge");
+      badge.className = `w-12 h-12 rounded-2xl ${job.color} flex items-center justify-center font-display font-bold text-white text-base shrink-0`;
+      badge.textContent = job.initials;
+
+      document.getElementById("modalCategoryBadge").textContent = job.category;
+      document.getElementById("modalJobTitle").textContent = job.title;
+      document.getElementById("modalCompanyMeta").textContent = `${job.company} • Posted ${job.postedDaysAgo === 1 ? 'Today' : job.postedDaysAgo + ' days ago'}`;
+      document.getElementById("modalLocation").textContent = `${job.region} (${job.country})`;
+      document.getElementById("modalWorkMode").textContent = job.workMode;
+      document.getElementById("modalEmployment").textContent = job.employmentType;
+      document.getElementById("modalCompensation").textContent = job.compensation;
+      document.getElementById("modalEligibility").textContent = " " + job.eligibilityNote;
+      document.getElementById("modalDescription").textContent = job.fullDescription;
+
+      document.getElementById("modalResponsibilities").innerHTML = job.responsibilities
+        .map(r => `<li>${r}</li>`)
+        .join("");
+
+      document.getElementById("modalTags").innerHTML = job.tags
+        .map(t => `<span class="text-xs font-medium bg-slate-100 text-navy-900 px-3 py-1.5 rounded-lg">${t}</span>`)
+        .join("");
+
+      document.getElementById("modalPartnerName").textContent = job.partnerName;
+      document.getElementById("modalExternalApplyBtn").href = job.externalUrl;
+
+      document.getElementById("jobModal").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    };
+
+    window.closeJobModal = function() {
+      document.getElementById("jobModal").classList.add("hidden");
+      document.body.style.overflow = "";
+    };
+
+    window.openWaitlistModal = function(featureName) {
+      document.getElementById("waitlistTitle").textContent = `Early Access: ${featureName}`;
+      document.getElementById("waitlistConfirmation").classList.add("hidden");
+      document.getElementById("waitlistModal").classList.remove("hidden");
+    };
+
+    window.closeWaitlistModal = function() {
+      document.getElementById("waitlistModal").classList.add("hidden");
+    };
+
+    // Start Prototype
+    init();
+  </script>
+</body>
+</html>
+```
